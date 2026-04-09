@@ -1,8 +1,5 @@
-/* ambil font dari google */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
 
-
-/* reset dasar biar layout konsisten */
 *{
     margin: 0;
     padding: 0;
@@ -10,21 +7,15 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* ukuran font dasar */
 html{
     font-size: 62.5%;
 }
 
-/* background utama website */
 body{
     background: rgb(30, 30, 30);
     color: white;
 }
 
-
-/* ================= HEADER ================= */
-
-/* header atas website */
 header{
     position: fixed;
     top: 0;
@@ -36,17 +27,12 @@ header{
     background: rgb(46, 46, 46);
 }
 
-/* logo nama gw */
 .logo{
     font-size: 3rem;
     color: #0ef;
     font-weight: 600;
 }
 
-
-/* ================= MENU NAVBAR ================= */
-
-/* link menu */
 nav a{
     color: white;
     font-size: 1.8rem;
@@ -54,20 +40,14 @@ nav a{
     transition: 0.3s;
 }
 
-/* efek hover menu */
 nav a:hover{
     color: #0ef;
 }
 
-/* menu aktif */
 nav a.active{
     color: #0ef;
 }
 
-
-/* ================= HOME SECTION ================= */
-
-/* layout halaman utama */
 .home{
     display: flex;
     align-items: center;
@@ -77,40 +57,31 @@ nav a.active{
     padding: 5rem 9%;
 }
 
-/* foto profil */
 .home-img img{
     width: 30vw;
     border-radius: 50%;
     box-shadow: 0 0 25px #0ef;
 }
 
-/* judul utama */
 .home-content h1{
     font-size: 5rem;
 }
 
-/* warna nama */
 .home-content span{
     color: #0ef;
 }
 
-/* sub judul */
 .home-content h3{
     font-size: 3rem;
     margin-top: 1rem;
 }
 
-/* deskripsi */
 .home-content p{
     font-size: 1.6rem;
     margin: 1.5rem 0;
     max-width: 500px;
 }
 
-
-/* ================= SOSIAL ICON ================= */
-
-/* icon sosmed */
 .sosial-icons a{
     display: inline-flex;
     align-items: center;
@@ -125,17 +96,12 @@ nav a.active{
     transition: 0.3s;
 }
 
-/* efek hover icon */
 .sosial-icons a:hover{
     background: #0ef;
     color: black;
     transform: scale(1.2);
 }
 
-
-/* ================= BUTTON ================= */
-
-/* tombol */
 .btn{
     display: inline-block;
     padding: 1rem 3rem;
@@ -147,94 +113,73 @@ nav a.active{
     transition: 0.3s;
 }
 
-/* efek hover tombol */
 .btn:hover{
     transform: scale(1.1);
 }
 
-
-/* ================= ABOUT PAGE ================= */
-
-/* background halaman about */
 .about-page{
     background: rgb(30, 30, 30);
 }
 
-/* warna logo */
 .about-page .logo{
     color: #0ef;
 }
 
-/* warna menu */
 .about-page nav a{
     color: #ffffff;
 }
 
-/* menu aktif */
 .about-page nav a.active{
     color: #0ef;
 }
 
-/* judul */
 .about-page .home-content h1{
     color: white;
 }
 
-/* warna highlight nama */
 .about-page .home-content span{
     color: #0ef;
 }
 
-/* teks */
 .about-page .home-content p{
     color: white;
 }
 
-/* foto */
 .about-page img{
     border: 3px solid #ffffff;
     box-shadow: 0 0 30px #0ef;
 }
 
-/* tombol */
 .about-page .btn{
     background: #0ef;
     color: black;
 }
 
-/* hover tombol */
 .about-page .btn:hover{
     background: #0ef;
 }
-
-
-/* ================= SKILLS PAGE ================= */
 
 .skills-page{
     background: rgb(30, 30, 30);
 }
 
-/* section skills */
 .skills-section{
     min-height: 100vh;
     padding: 8rem 9%;
 }
 
-/* judul */
 .skills-title h1{
     font-size: 4rem;
     margin-top: 2rem;
     margin-bottom: 3rem;
 }
 
-/* container card */
 .skills-container{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 3rem;
 }
 
-/* card skill */
 .skill-card{
     background: rgb(50, 50, 50);
     padding: 3rem;
@@ -242,53 +187,41 @@ nav a.active{
     transition: 0.3s;
 }
 
-/* icon skill */
 .skill-card i{
     font-size: 3rem;
     color: #0ef;
     margin-bottom: 1rem;
 }
 
-/* judul skill */
 .skill-card h3{
     font-size: 2rem;
     margin-bottom: 1rem;
 }
 
-/* deskripsi skill */
 .skill-card p{
     font-size: 1.4rem;
     color: #bbb;
 }
 
-/* efek hover card */
 .skill-card:hover{
     transform: translateY(-10px);
     box-shadow: 0 0 20px #0ef;
 }
 
-
-/* ================= CONTACT PAGE ================= */
-
 .contact-page{
     background: rgb(29, 29, 29);
 }
 
-/* section contact */
 .contact{
     min-height: 100vh;
     padding: 10rem 9%;
 }
 
-/* layout contact */
 .contact-container{
     display: flex;
     gap: 5rem;
     align-items: flex-start;
 }
-
-
-/* kiri contact */
 
 .contact-left{
     width: 50%;
@@ -309,7 +242,6 @@ nav a.active{
     margin-top: 2rem;
 }
 
-/* icon sosmed */
 .contact-social{
     margin-top: 4rem;
 }
@@ -318,9 +250,6 @@ nav a.active{
     margin-right: 1rem;
     font-size: 2rem;
 }
-
-
-/* kanan contact */
 
 .contact-right{
     width: 50%;
@@ -334,13 +263,11 @@ nav a.active{
     margin-bottom: 3rem;
 }
 
-/* form */
 .contact-right form{
     display: flex;
     flex-direction: column;
 }
 
-/* input form */
 .contact-right input,
 .contact-right textarea{
     background: transparent;
@@ -351,12 +278,10 @@ nav a.active{
     color: white;
 }
 
-/* textarea */
 .contact-right textarea{
     height: 100px;
 }
 
-/* tombol kirim */
 .contact-right button{
     padding: 1rem;
     background: #0ef;
@@ -366,7 +291,6 @@ nav a.active{
     transition: 0.3s;
 }
 
-/* hover tombol */
 .contact-right button:hover{
     background: rgb(0, 95, 102);
 }
