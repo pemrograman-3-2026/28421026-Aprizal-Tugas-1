@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- Ini buat ngasih tau browser kalau ini file HTML5 -->
+
+<html lang="id">
+<!-- Bahasa website diset ke Indonesia -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Biar tulisan bisa support huruf normal kayak é, dll -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Biar website responsive di HP -->
+
+    <title>Portfolio Website</title>
+    <!-- Judul yang muncul di tab browser -->
+
+    <!-- ini buat nyambungin file CSS biar website ada styling nya -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ini buat ambil icon dari font awesome (icon sosmed dll) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<!-- Semua isi website ada di dalam body -->
+
+    <!-- header ini bagian atas website -->
+    <header>
+
+        <!-- ini logo / nama website gw -->
+        <a href="#" class="logo">PORTOFOLIO</a>
+
+        <!-- menu navigasi ke halaman lain -->
+        <nav>
+            <a href="#" class="active">Home</a>
+            <!-- halaman utama -->
+
+            <a href="about.html">About</a>
+            <!-- halaman tentang gw -->
+
+            <a href="skills.html">Skills</a>
+            <!-- halaman skill -->
+
+            <a href="contact.html">Contact</a>
+            <!-- halaman kontak -->
+        </nav>
+
+    </header>
+
+    <!-- ini section halaman home / landing page -->
+    <section class="home">
+
+        <!-- ini tempat foto profil gw -->
+        <div class="home-img">
+            <img src="main.png" alt="foto saya">
+            <!-- gambar ini diambil dari file main.png -->
+        </div>
+
+        <!-- ini isi teks di sebelah foto -->
+        <div class="home-content">
+
+            <!-- judul perkenalan -->
+            <h1>Hi, It's <span>Aprizal</span></h1>
+
+            <!-- teks typing style -->
+            <h3 class="typing-text">
+                I'm a <span>Student</span>
+            </h3>
+
+            <!-- deskripsi singkat -->
+            <p>
+                Saya lagi belajar web development dan mulai membangun portfolio website sendiri.
+                Fokus saya saat ini di HTML, CSS, dan pengembangan desain web.
+            </p>
+
+            <!-- icon sosial media -->
+            <div class="sosial-icons">
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <!-- icon linkedin -->
+
+                <a href=""><i class="fa-brands fa-github"></i></a>
+                <!-- icon github -->
+
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <!-- icon twitter -->
+
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <!-- icon instagram -->
+            </div>
+
+            <!-- tombol buat call to action -->
+            <a href="#" class="btn">Hire me</a>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
